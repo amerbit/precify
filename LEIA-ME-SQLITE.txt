@@ -1,0 +1,38 @@
+CONTROLE DE PRECIFICAÇÕES - VERSÃO SQLITE
+
+Esta versão NÃO usa artifact_tool.
+
+ARQUIVOS
+- controle_precificacao/: código-fonte modular do programa
+- DEBUG - Controle de Precificação.bat: executa o programa e exibe erros
+- COMPILAR - Controle de Precificação.bat: instala dependências e gera o executável
+- requirements_sqlite.txt: lista de dependências
+- ARQUITETURA.md: guia dos módulos para manutenção do código
+
+INSTALAÇÃO
+1. Extraia todos os arquivos para uma pasta.
+2. Dê dois cliques em DEBUG - Controle de Precificação.bat para testar o programa.
+3. Depois, dê dois cliques em COMPILAR - Controle de Precificação.bat para gerar o executável.
+
+FUNCIONAMENTO
+- Importe o PDF do relatório 218.
+- O programa lê o campo Nº Trans. Ent.
+- Novas transações entram como Pendente.
+- Transações já cadastradas não são duplicadas.
+- Selecione uma ou várias linhas e clique em NF conferida.
+- Use NF cancelada (botão vermelho) somente após confirmar a operação.
+- Uma NF cancelada pode voltar para Pendente e ser relançada pelo PDF.
+- Dê dois cliques em uma NF para visualizar seus itens: verde significa
+  produto já conferido; vermelho significa que ainda precisa de conferência.
+- O histórico fica salvo no arquivo precificacoes.db.
+
+INTERFACE
+- A tela usa PySide6/Qt, com aparência nativa para Windows e grade de leitura.
+- Os filtros de cada coluna abrem pelo cabeçalho e fecham ao clicar fora.
+
+IMPORTANTE
+- Não apague o arquivo precificacoes.db.
+- Ele será criado automaticamente ao abrir o programa.
+- Para fazer backup, copie esse arquivo para outro local.
+- Para alterar o código, consulte ARQUITETURA.md. A interface, o banco,
+  a importação de PDF e os relatórios foram separados em módulos.
