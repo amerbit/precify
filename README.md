@@ -1,4 +1,4 @@
-# PRECIFY By Allan Gustavo
+# PRECIFY 
 
 Sistema local para controle de precificações a partir do Relatório 218.
 
