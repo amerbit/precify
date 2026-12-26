@@ -2,7 +2,7 @@ CONTROLE DE PRECIFICAÇÕES - VERSÃO SQLITE
 
 Esta versão NÃO usa artifact_tool.
 
-ARQUIVOS 96981039029,+55 96 9115-7798
+ARQUIVOS
 - controle_precificacao/: código-fonte modular do programa
 - DEBUG - Controle de Precificação.bat: executa o programa e exibe erros
 - COMPILAR - Controle de Precificação.bat: instala dependências e gera o executável
