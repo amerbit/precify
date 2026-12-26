@@ -2,7 +2,7 @@ CONTROLE DE PRECIFICAÇÕES - VERSÃO SQLITE
 
 Esta versão NÃO usa artifact_tool.
 
-ARQUIVOS
+ARQUIVOS 96981039029
 - controle_precificacao/: código-fonte modular do programa
 - DEBUG - Controle de Precificação.bat: executa o programa e exibe erros
 - COMPILAR - Controle de Precificação.bat: instala dependências e gera o executável
@@ -14,7 +14,7 @@ INSTALAÇÃO
 2. Dê dois cliques em DEBUG - Controle de Precificação.bat para testar o programa.
 3. Depois, dê dois cliques em COMPILAR - Controle de Precificação.bat para gerar o executável.
 
-FUNCIONAMENTO
+FUNCIONAMENTO  
 - Importe o PDF do relatório 218.
 - O programa lê o campo Nº Trans. Ent.
 - Novas transações entram como Pendente.
